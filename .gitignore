@@ -1,0 +1,45 @@
+# 编译生成的文件
+*.o
+*.exe
+*.out
+*.app
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+
+# 调试文件
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 构建目录
+build/
+bin/
+obj/
+
+# 测试输出
+test_output/
+wave/
+
+# 备份文件
+*.backup
+*_backup/
